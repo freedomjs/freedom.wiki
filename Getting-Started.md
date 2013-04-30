@@ -17,7 +17,7 @@ This is where all your front end code goes.
 
 # FreeDOM Apps in 5 Steps
 1. Create a application script that will be loaded into the web worker.  This is just a normal Javascript file that you write.  Read about the [freedom.emit] (#FIXME) and [freedom.on] (#FIXME) functions to learn how to communicate to and from your Main UI.
-2. Write your (manifest file) (/UWNetworksLab/freedom/wiki/Manifest-Files)
+2. Write your [manifest file] (/UWNetworksLab/freedom/wiki/Manifest-Files)
 3. Write your Main UI
 4. Include FreeDOM as mentioned above.
 5. Congratulations, you now have a FreeDOM Web App!  For a more detailed introduction to FreeDOM, see [My First App (Tutorial)] (#FIXME)
