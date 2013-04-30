@@ -6,3 +6,4 @@ Welcome to the FreeDOM wiki!  Here, you will find resources to start developing 
 
 # References
 * [Manifest Files] (/UWNetworksLab/freedom/wiki/Manifest-Files)
+* [Code Reference] (/UWNetworksLab/freedom/wiki/FreeDOM-Code-Reference)
