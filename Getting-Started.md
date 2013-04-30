@@ -7,7 +7,7 @@ A FreeDOM Application can be modeled as three major components.  The FreeDOM web
 ## FreeDOM Web Worker
 This is the main process required for FreeDOM to run.  This is started by including the [compiled freedom.js](#FIXME) file in your HTML code.  When loading your code, you need to specify a [manifest file] (#FIXME) indicating the location and information about your application code.  In the example code below, our manifest file is specified in `manifest.json`.
 
-`<script type="text/javascript" src="freedom.js" data-manifest="manifest.json"></script>`
+    <script type="text/javascript" src="freedom.js" data-manifest="manifest.json"></script>
 
 ## Application Web Worker
 Once FreeDOM loads your application from the manifest file, it will be run in a separate browser process that waits and responds to requests from the Main UI.
