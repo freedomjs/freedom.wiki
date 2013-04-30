@@ -1,1 +1,5 @@
 Welcome to the FreeDOM wiki!  Here, you will find resources to start developing applications with the FreeDOM API.  If you are new to FreeDOM, check out the [Getting Started] (/UWNetworksLab/freedom/wiki/Getting-Started) section.
+
+# Resources
+* [Getting Started] (/UWNetworksLab/freedom/wiki/Getting-Started)
+* [Compiling FreeDOM] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM)
