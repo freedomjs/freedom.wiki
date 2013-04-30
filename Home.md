@@ -1,1 +1,1 @@
-Welcome to the FreeDOM wiki!  Here, you will find resources to start developing applications with the FreeDOM API.  If you are new to FreeDOM, check out the [Getting Started] (Getting-Started) section.
+Welcome to the FreeDOM wiki!  Here, you will find resources to start developing applications with the FreeDOM API.  If you are new to FreeDOM, check out the [Getting Started] (./Getting-Started) section.
