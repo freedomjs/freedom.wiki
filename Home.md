@@ -3,3 +3,6 @@ Welcome to the FreeDOM wiki!  Here, you will find resources to start developing 
 # Resources
 * [Getting Started] (/UWNetworksLab/freedom/wiki/Getting-Started)
 * [Compiling FreeDOM] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM)
+
+# References
+* [Manifest Files] (/UWNetworksLab/freedom/wiki/Manifest-Files)
