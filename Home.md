@@ -1,1 +1,1 @@
-Welcome to the freedom wiki!
+Welcome to the FreeDOM wiki!  Here, you will find resources to start developing applications with the FreeDOM API.
