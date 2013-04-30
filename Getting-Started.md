@@ -16,7 +16,7 @@ Once FreeDOM loads your application from the manifest file, it will be run in a 
 This is where all your front end code goes.
 
 # FreeDOM Apps in 5 Steps
-1. Create a application script that will be loaded into the web worker.  This is just a normal Javascript file that you write.  Read about the [freedom.emit] (#FIXME) and [freedom.on] (#FIXME) functions to learn how to communicate to and from your Main UI.
+1. Create a application script that will be loaded into the web worker.  This is just a normal Javascript file that you write.  Read about the [freedom.emit] (/UWNetworksLab/freedom/wiki/FreeDOM-Code-Reference#freedomemit) and [freedom.on] (/UWNetworksLab/freedom/wiki/FreeDOM-Code-Reference#freedomon) functions to learn how to communicate to and from your Main UI.
 2. Write your [manifest file] (/UWNetworksLab/freedom/wiki/Manifest-Files)
 3. Write your Main UI
 4. Include FreeDOM as mentioned above.
