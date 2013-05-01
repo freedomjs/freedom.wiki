@@ -20,4 +20,4 @@ This is where all your front end code goes.
 2. Write your [manifest file] (/UWNetworksLab/freedom/wiki/Manifest-Files)
 3. Write your Main UI
 4. Include FreeDOM as mentioned above.
-5. Congratulations, you now have a FreeDOM Web App!  For a more detailed introduction to FreeDOM, see [My First App (Tutorial)] (#FIXME)
+5. Congratulations, you now have a FreeDOM Web App!  For a more detailed introduction to FreeDOM, see [My First App (Tutorial)] (/UWNetworksLab/freedom/wiki/My-First-App-(Tutorial))
