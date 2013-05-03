@@ -24,3 +24,6 @@ This listens for any FreeDOM messages sent out by [freedom.emit] (#freedomemit) 
     freedom.on("combineWords", function(words) {
       // Do stuff
     });
+
+# freedom.reflectEvents
+This boolean property will determine the behavior of the FreeDOM object.  By default reflectEvents is is `true`, which means that handlers set by [freedom.on](#freedomon) will be triggered if they match your own calls to [freedom.emit](#freedomemit).  By setting reflectEvents to `false`, these handlers will only be triggered by matching events emitted by the remote module.
