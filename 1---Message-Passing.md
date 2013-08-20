@@ -20,19 +20,6 @@ Converting the string to uppercase letters is not hard, but how do we return it 
       freedom.emit("makeUpper_response", result);
     });
 
-We're now ready to move on to making our manifest file.
-
-# Writing the Manifest File
-In order for our script to be recognized and imported by FreeDOM, we need to write a [manifest file] (/UWNetworksLab/freedom/wiki/Manifest-Files) for it.  We don't need anything special for it, so we'll write a very basic one.  Save this file in myApplication.json.
-
-    {
-      "name": "My First App",
-      "description": "Provides an interface for making strings uppercase."
-      "app": {
-        "script": "myApplication.js"
-      }
-    }
-
 # Writing the Main UI
 The Main UI is exactly like writing a normal website with HTML, Javascript, and CSS.  Our Main UI is in index.htm, the file looks like this.
 
