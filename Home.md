@@ -4,12 +4,17 @@ We don't get in the way of your app, but let you build complex web services with
 
 ## Where do I start?
 1. Follow our [tutorial] (/UWNetworksLab/freedom/wiki/0.-Getting-Started).
-2. Read the [Overview] (/UWNetworksLab/freedom/wiki/Overview).
-3. Add FreeDOM to your project!
+2. Read the [Overview] (/UWNetworksLab/freedom/wiki/Overview), describing core concepts in `freedom.js`
+3. Add `freedom.js` to your project!
 
 # Tutorials
 * [0. Getting Started] (/UWNetworksLab/freedom/wiki/0.-Getting-Started)
-* [1. My First App (Tutorial)] (/UWNetworksLab/freedom/wiki/1.-Message-Passing)
+* [1. Message Passing] (/UWNetworksLab/freedom/wiki/1.-Message-Passing)
+* [2. Module Dependencies] (/UWNetworksLab/freedom/wiki/2.-Module-Dependencies)
+* [3. Storage API] (/UWNetworksLab/freedom/wiki/3.-Storage-API)
+* [4. Multi-user API] (/UWNetworksLab/freedom/wiki/4.-Identity-API)
+* [5. Transport API] (/UWNetworksLab/freedom/wiki/5.-Transport-API)
+* [6. View API] (/UWNetworksLab/freedom/wiki/5.-View-API)
 
 # References
 * [FreeDOM Manifest Format] (/UWNetworksLab/freedom/wiki/Manifest-Files)
