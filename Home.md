@@ -7,17 +7,17 @@ We don't get in the way of your app, but let you build complex web services with
 3. Add `freedom.js` to your project!
 
 # Tutorials
-* [0. Getting Started] (/UWNetworksLab/freedom/wiki/0.-Getting-Started)
-* [1. Message Passing] (/UWNetworksLab/freedom/wiki/1.-Message-Passing)
-* [2. Module Dependencies] (/UWNetworksLab/freedom/wiki/2.-Module-Dependencies)
-* [3. Storage API] (/UWNetworksLab/freedom/wiki/3.-Storage-API)
-* [4. Multi-user API] (/UWNetworksLab/freedom/wiki/4.-Identity-API)
-* [5. Transport API] (/UWNetworksLab/freedom/wiki/5.-Transport-API)
-* [6. View API] (/UWNetworksLab/freedom/wiki/5.-View-API)
+* [0. Getting Started] (wiki/0.-Getting-Started)
+* [1. Message Passing] (wiki/1.-Message-Passing)
+* [2. Module Dependencies] (wiki/2.-Module-Dependencies)
+* [3. Storage API] (wiki/3.-Storage-API)
+* [4. Multi-user API] (wiki/4.-Identity-API)
+* [5. Transport API] (wiki/5.-Transport-API)
+* [6. View API] (5.-View-API)
 
 # References
-* [FreeDOM Manifest Format] (/UWNetworksLab/freedom/wiki/Manifest-Files)
-* [FreeDOM API] (/UWNetworksLab/freedom/wiki/FreeDOM-Code-Reference)
+* [FreeDOM Manifest Format] (wiki/Manifest-Files)
+* [FreeDOM API] (wiki/FreeDOM-Code-Reference)
 
 # Internals
-* [Working on FreeDOM] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM)
+* [Working on FreeDOM] (wiki/Compiling-FreeDOM)
