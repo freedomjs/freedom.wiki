@@ -28,3 +28,9 @@ Here are a list of projects currently using freedom.js. Due to the highly unstab
 * [UProxy] (https://github.com/UWNetworksLab/UProxy) - P2P proxy tool
 * [InstaCDN] (https://github.com/UWNetworksLab/instacdn) - Hybrid P2P-CDN for images
 * [Agora] (https://github.com/UWNetworksLab/agora) - Multi-user file synchronization
+
+# freedom.js Runtimes
+These are the various runtime environments we are working on. Under heavy development
+* [Chrome App] (https://github.com/UWNetworksLab/freedom-chrome)
+* [NodeJS] ()
+* [Firefox Extension] ()
