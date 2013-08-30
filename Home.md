@@ -21,3 +21,10 @@ We don't get in the way of your app, but let you build complex web services with
 
 # Internals
 * [Working on FreeDOM] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM)
+
+# Users
+Here are a list of projects currently using freedom.js. Due to the highly unstable nature of our API, most of these are expected to be broken at any time. They are listed in order of likelihood to work:
+* [FreeDOM demos] (https://github.com/UWNetworksLab/freedom/tree/master/demo)
+* [UProxy] (https://github.com/UWNetworksLab/UProxy) - P2P proxy tool
+* [InstaCDN] (https://github.com/UWNetworksLab/instacdn) - Hybrid P2P-CDN for images
+* [Agora] (https://github.com/UWNetworksLab/agora) - Multi-user file synchronization
