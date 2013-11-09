@@ -1,5 +1,5 @@
 # About
-* [Overview] (./Overview)
+* [Overview] (Overview)
 * [Applications] (Applications)
 * [Research] (Research)
 * [Who We Are] (Who)
