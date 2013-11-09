@@ -1,21 +1,21 @@
 # About
-* [Overview] (Overview)
-* [Applications] (Applications)
-* [Research] (Research)
-* [Who We Are] (Who)
+* [Overview] (wiki/Overview)
+* [Applications] (wiki/Applications)
+* [Research] (wiki/Research)
+* [Who We Are] (wiki/Who)
 
 # Tutorials
-0. [Getting Started] (0.-Getting-Started)
-1. [Message Passing] (1.-Message-Passing)
-2. [Module Dependencies] (2.-Module-Dependencies)
-3. [Storage API] (3.-Storage-API)
-4. [Multi-user API] (4.-Identity-API)
-5. [Transport API] (5.-Transport-API)
-6. [View API] (6.-View-API)
+0. [Getting Started] (wiki/0.-Getting-Started)
+1. [Message Passing] (wiki/1.-Message-Passing)
+2. [Module Dependencies] (wiki/2.-Module-Dependencies)
+3. [Storage API] (wiki/3.-Storage-API)
+4. [Multi-user API] (wiki/4.-Identity-API)
+5. [Transport API] (wiki/5.-Transport-API)
+6. [View API] (wiki/6.-View-API)
 
 # References
-* [FreeDOM Manifest Format] (Manifest-Files)
-* [FreeDOM API] (FreeDOM-Code-Reference)
+* [FreeDOM Manifest Format] (wiki/Manifest-Files)
+* [FreeDOM API] (wiki/FreeDOM-Code-Reference)
 
 # Internals
-* [Working on FreeDOM] (Compiling-FreeDOM)
+* [Working on FreeDOM] (wiki/Compiling-FreeDOM)
