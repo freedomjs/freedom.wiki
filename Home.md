@@ -1,6 +1,7 @@
 # About
 * [Overview] (/UWNetworksLab/freedom/wiki/Overview)
 * [Applications] (/UWNetworksLab/freedom/wiki/Applications)
+* [Research] (/UWNetworksLab/freedom/wiki/Research)
 * [Who We Are] (/UWNetworksLab/freedom/wiki/Who)
 
 # Tutorials
