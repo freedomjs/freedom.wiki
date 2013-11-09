@@ -2,7 +2,7 @@
 * [Overview] (wiki/Overview)
 * [Applications] (wiki/Applications)
 * [Research] (wiki/Research)
-* [Who We Are] (wiki/Who)
+* [Who We Are] (wiki/Who-We-Are)
 
 # Tutorials
 0. [Getting Started] (wiki/0.-Getting-Started)
