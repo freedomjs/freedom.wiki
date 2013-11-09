@@ -1,6 +1,7 @@
 Here are a list of projects currently using freedom.js. Add yourself to this list. You know you want to
 
 ### uProxy
+![uProxy](http://netlab.cs.washington.edu/wp-content/uploads/2013/10/uproxy.png)
 uProxy is a browser extension that lets users share alternative more secure routes to the Internet. It's like a personalized VPN service that you set up for yourself and your friends. uProxy helps users protect each other from third parties who may try to watch, block, or redirect users’ Internet connections.
 * [Website] (https://uproxy.org)
 * [Source Code] (https://github.com/UWNetworksLab/UProxy)
