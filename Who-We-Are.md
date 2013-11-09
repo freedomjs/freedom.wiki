@@ -1,1 +1,1 @@
-freedom.js is being developed with love at the University of Washington [Networks Lab] (http://netlab.cs.washington.edu). For a summary of related research built on top of freedom.js, see [Research]. We are looking for collaborators, developers, industry partners, and 
+freedom.js is being developed with love at the University of Washington [Networks Lab] (http://netlab.cs.washington.edu). For a summary of related research built on top of freedom.js, see [Research] (Research). We are looking for collaborators, developers, industry partners, and 
