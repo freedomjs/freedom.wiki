@@ -1,10 +1,7 @@
-freedom.js is a runtime for distributed web applications.
-We don't get in the way of your app, but let you build complex web services without worrying about where data or code will reside. Instead, FreeDOM takes care of the distributed systems work to reduce your costs, keep your users in control of their data, and make your app as available and convenient as a cloud-based approach.
-
-## Where do I start?
-1. Read the [Overview] (/UWNetworksLab/freedom/wiki/Overview), describing core concepts in `freedom.js`.
-2. Follow our [tutorial] (/UWNetworksLab/freedom/wiki/0.-Getting-Started).
-3. Add `freedom.js` to your project!
+# About
+* [Overview] (/UWNetworksLab/freedom/wiki/Overview)
+* [Applications] (/UWNetworksLab/freedom/wiki/Applications)
+* [FreeDOM Runtime] (/UWNetworksLab/freedom/wiki/Runtime)
 
 # Tutorials
 * [0. Getting Started] (/UWNetworksLab/freedom/wiki/0.-Getting-Started)
@@ -23,7 +20,7 @@ We don't get in the way of your app, but let you build complex web services with
 * [Working on FreeDOM] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM)
 
 # Users
-Here are a list of projects currently using freedom.js. Due to the highly unstable nature of our API, most of these are expected to be broken at any time. They are listed in order of likelihood to work:
+Here are a list of projects currently using freedom.js.
 * [FreeDOM demos] (https://github.com/UWNetworksLab/freedom/tree/master/demo)
 * [UProxy] (https://github.com/UWNetworksLab/UProxy) - P2P proxy tool
 * [InstaCDN] (https://github.com/UWNetworksLab/instacdn) - Hybrid P2P-CDN for images
