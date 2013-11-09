@@ -1,7 +1,7 @@
 # About
 * [Overview] (/UWNetworksLab/freedom/wiki/Overview)
 * [Applications] (/UWNetworksLab/freedom/wiki/Applications)
-* [FreeDOM Runtime] (/UWNetworksLab/freedom/wiki/Runtime)
+* [Who We Are] (/UWNetworksLab/freedom/wiki/Who)
 
 # Tutorials
 * [0. Getting Started] (/UWNetworksLab/freedom/wiki/0.-Getting-Started)
@@ -18,16 +18,3 @@
 
 # Internals
 * [Working on FreeDOM] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM)
-
-# Users
-Here are a list of projects currently using freedom.js.
-* [FreeDOM demos] (https://github.com/UWNetworksLab/freedom/tree/master/demo)
-* [UProxy] (https://github.com/UWNetworksLab/UProxy) - P2P proxy tool
-* [InstaCDN] (https://github.com/UWNetworksLab/instacdn) - Hybrid P2P-CDN for images
-* [Agora] (https://github.com/UWNetworksLab/agora) - Multi-user file synchronization
-
-# freedom.js Runtimes
-These are the various runtime environments we are working on. Under heavy development
-* [Chrome App] (https://github.com/UWNetworksLab/freedom-chrome)
-* [NodeJS] ()
-* [Firefox Extension] ()
