@@ -9,7 +9,7 @@
 1. [Message Passing] (wiki/1.-Message-Passing)
 2. [Module Dependencies] (wiki/2.-Module-Dependencies)
 3. [Storage API] (wiki/3.-Storage-API)
-4. [Multi-user API] (wiki/4.-Identity-API)
+4. [Social API] (wiki/4.-Social-API)
 5. [Transport API] (wiki/5.-Transport-API)
 6. [View API] (wiki/6.-View-API)
 
