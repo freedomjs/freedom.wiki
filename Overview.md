@@ -18,7 +18,7 @@ Here's where sh*t gets crazy. freedom.js modules can migrate to different freedo
 The Web is complex enough as it is. We're opening up a can of worms, but by golly, there's some big fish to catch. Here's some things we're building with freedom.js:
 
 ### freedom.js Applications
-Check out our [Applications] (wiki/Applications). freedom.js apps are portable to any freedom.js-compatible Runtime. These run on their own, but can also work in both Radiatus and Mist.
+Check out our [Applications] (Applications). freedom.js apps are portable to any freedom.js-compatible Runtime. These run on their own, but can also work in both Radiatus and Mist.
 
 ### Radiatus
 Developer security. Same model as existing apps, but with more security.
@@ -30,4 +30,4 @@ For developers, build complex web services without worrying about where data or 
 We compile our stuff everyday right here:
 [freedom.js](https://homes.cs.washington.edu/~wrs/freedom.js)
 
-For more information on how to get started, check out our [tutorial] (wiki/0.-Getting-Started).
+For more information on how to get started, check out our [tutorial] (0.-Getting-Started).
