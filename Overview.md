@@ -4,23 +4,26 @@ freedom.js is a runtime for distributed web applications. The Web is shaping up 
 Let's stop thinking in terms of server-side and client-side code. We should just write applications. freedom.js apps are 100% JavaScript and shipped with the page when you visit. You deploy a freedom.js app by shipping static JavaScript files. Host on GitHub pages, distribute with a CDN (there's a bunch of free ones).
 
 ### The browser tab is a process
-
-Secure sandboxes, modular code
-Link to other developers
-Dynamically Composable applications
-Dynamic linking with sandboxes
+A pretty powerful one too. So let's treat it like one. HTML standards and improvements to the JavaScript engine are making browsers a powerful runtime environment. freedom.js apps written as a collection of backend freedom.js modules, where each module runs in its own thread of execution with an isolated namespace. Modules communicate with each other and with the front-end UI using JavaScript message-passing primitives. For example, we can write a game using using familiar client-side frameworks like AngularJS or Backbone. However, instead of communicating with application logic that lives in the web server using XMLHTTPRequests or WebSockets, write your application in a freedom.js module and talk to it using freedom.emit(...) and freedom.on(...) semantics. Because each module lives in its own sandbox, you can feel more comfortable dynamically loading code from other developers and compose more complex applications.
 
 ### Give your app superpowers
-Each freedom.js module has access to 3 sets of APIs (Storage, Social, and Transport), with more forthcoming. 
-APIs for multi-user P2P
-Libraries
-Code reuse
-Plug and play implementations
+Each freedom.js module has access to 3 sets of APIs (Storage, Social, and Transport), with more forthcoming. The Storage API provides access to persistent storage. The Social API provides access to a user's social network. Lastly, the Transport API provides direct peer-to-peer communications abilities between 2 users. Since every user runs their own freedom.js backend modules, write your application in terms of interacting users in true peer-to-peer fashion.
+
+We provide a number of existing API providers that back these APIs, like WebRTC Transport and XMPP Social. Plug and play different providers without any changes to your application code. Want to write your own provider? Go for it! When you write an API provider, any freedom.js app should be able to use it seamlessly.
 
 ### Now let's make it distributed
-Migration
-Distributed but auto hook up
-Resource location
+Here's where sh*t gets crazy. freedom.js modules can migrate to different freedom.js runtimes, and you're in control of that. Why migrate? Well for one, browser tabs can get suspended and closed pretty easily. freedom.js runtimes are most often uses to keep your user's backend modules always running. You might also want to write an API provider that's only possible in another environment. For example, you might want to write a Storage provider that's backed by a Cassandra cluster. You might want to write a Transport provider that uses raw network sockets. freedom.js helps you keep your modules properly connected during migration so that your app works flawlessly.
+
+## Why are you doing this to us?
+The Web is complex enough as it is. We're opening up a can of worms, but by golly, there's some big fish to catch. Here's some things we're building with freedom.js
+
+### freedom.js Applications
+Check out 
+
+### Radiatus
+
+### Mist
+
 
 User privacy - gov surveillance, advertising
 
@@ -33,28 +36,7 @@ infrasrtructure integrity, proprietary code, private data
 
 Developer cost
 
-Toast petite
+We compile our stuff everyday right here:
+[freedom.js](https://homes.cs.washington.edu/~wrs/freedom.js)
 
-
-
-# Components
-
-A FreeDOM Application can be modeled as three major components.  The FreeDOM web worker, the application web worker, and the main UI.
-
-## FreeDOM Web Worker
-This is the main process required for FreeDOM to run.  This is started by including the [compiled freedom.js](https://homes.cs.washington.edu/~wrs/freedom.js) file in your HTML code.  When loading your code, you need to specify a [manifest file] (/UWNetworksLab/freedom/wiki/Manifest-Files) indicating the location and information about your application code.  In the example code below, our manifest file is specified in `manifest.json`.
-
-    <script type="text/javascript" src="freedom.js" data-manifest="manifest.json"></script>
-
-## Application Web Worker
-Once FreeDOM loads your application from the manifest file, it will be run in a separate browser process that waits and responds to requests from the Main UI.
-
-## Main UI
-This is where all your front end code goes.
-
-# FreeDOM Apps in 5 Steps
-1. Create a application script that will be loaded into the web worker.  This is just a normal Javascript file that you write.  Read about the [freedom.emit] (/UWNetworksLab/freedom/wiki/FreeDOM-Code-Reference#freedomemit) and [freedom.on] (/UWNetworksLab/freedom/wiki/FreeDOM-Code-Reference#freedomon) functions to learn how to communicate to and from your Main UI.
-2. Write your [manifest file] (/UWNetworksLab/freedom/wiki/Manifest-Files)
-3. Write your Main UI
-4. Include FreeDOM as mentioned above.
-5. Congratulations, you now have a FreeDOM Web App!  For a more detailed introduction to FreeDOM, see [My First App (Tutorial)] (/UWNetworksLab/freedom/wiki/0.-Getting-Started)
+For more information on how to get started, check out our [tutorial] (wiki/0.-Getting-Started).
