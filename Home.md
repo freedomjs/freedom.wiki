@@ -16,6 +16,7 @@
 # References
 * [FreeDOM Manifest Format] (wiki/Manifest-Files)
 * [FreeDOM API] (wiki/FreeDOM-Code-Reference)
+* [Debugging] (wiki/Debugging)
 
 # Internals
 * [Working on FreeDOM] (wiki/Compiling-FreeDOM)
