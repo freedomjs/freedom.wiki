@@ -7,7 +7,7 @@ To make this easier, freedom provides a configuration option to switch the freed
 The easiest way to switch freedom to use iframes is to edit your script tag to include the ```portType:"frame"``` option.  An example would be:
 ```
      <script type='text/javascript' src='freedom.js' data-manifest='manifest.json'>
-     {portType: "frame"}
+     {"portType": "Frame"}
      </script>
 ```
 
