@@ -19,4 +19,4 @@
 * [Debugging] (wiki/Debugging)
 
 # Internals
-* [Working on freedom.js] (wiki/Compiling-FreeDOM)
+* [Working on freedom.js] (wiki/Compiling-freedom.js)
