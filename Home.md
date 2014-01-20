@@ -14,9 +14,9 @@
 6. [View API] (wiki/6.-View-API)
 
 # References
-* [FreeDOM Manifest Format] (wiki/Manifest-Files)
-* [FreeDOM API] (wiki/FreeDOM-Code-Reference)
+* [freedom.js Manifest Format] (wiki/Manifest-Files)
+* [The freedom.js API] (wiki/FreeDOM-Code-Reference)
 * [Debugging] (wiki/Debugging)
 
 # Internals
-* [Working on FreeDOM] (wiki/Compiling-FreeDOM)
+* [Working on freedom.js] (wiki/Compiling-FreeDOM)
