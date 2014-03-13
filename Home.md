@@ -14,8 +14,9 @@
 7. [Transport API] (wiki/Tutorial:-Transport-API)
 8. [View API] (wiki/Tutorial:-View-API)
 9. [Using your app in other environments] (wiki/Tutorial:-Cross-Platform)
+- e.g. node.js, Firefox/Chrome extensions, mobile
 10. [Write your own API provider] (wiki/Tutorial:-Custom-Provider)
-e.g. node.js, Firefox/Chrome extensions, mobile
+
 
 # References
 * [freedom.js Manifest Format] (wiki/Manifest-Files)
