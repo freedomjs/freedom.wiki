@@ -5,7 +5,7 @@
 * [Who We Are] (wiki/Who-We-Are)
 
 # Tutorials
-0. [Getting Started] (wiki/0.-Getting-Started)
+0. [Getting Started] (wiki/Tutorial:-Getting-Started)
 1. [Message Passing] (wiki/1.-Message-Passing)
 2. [Module Dependencies] (wiki/2.-Module-Dependencies)
 3. [Storage API] (wiki/3.-Storage-API)
