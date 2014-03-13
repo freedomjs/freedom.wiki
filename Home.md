@@ -5,13 +5,14 @@
 * [Who We Are] (wiki/Who-We-Are)
 
 # Tutorials
-0. [Getting Started] (wiki/Tutorial:-Getting-Started)
-1. [Message Passing] (wiki/1.-Message-Passing)
-2. [Module Dependencies] (wiki/2.-Module-Dependencies)
-3. [Storage API] (wiki/3.-Storage-API)
-4. [Social API] (wiki/4.-Social-API)
-5. [Transport API] (wiki/5.-Transport-API)
-6. [View API] (wiki/6.-View-API)
+1. [Getting Started] (wiki/Tutorial:-Getting-Started)
+2. [Declaring Your First Module] (wiki/Tutorial:-First-Module)
+3. [Message Passing] (wiki/Tutorial:-Message-Passing)
+4. [Module Dependencies] (wiki/Tutorial:-Module-Dependencies)
+5. [Storage API] (wiki/Tutorial:-Storage-API)
+6. [Social API] (wiki/Tutorial:-Social-API)
+7. [Transport API] (wiki/Tutorial:-Transport-API)
+8. [View API] (wiki/Tutorial:-View-API)
 
 # References
 * [freedom.js Manifest Format] (wiki/Manifest-Files)
