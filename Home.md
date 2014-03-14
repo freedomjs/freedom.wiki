@@ -1,8 +1,11 @@
+**freedom.js** is a framework for building peer-to-peer (P2P) web apps. freedom.js makes it easy to quickly create social interactive applications that instantly work in modern web browsers, Chrome packaged apps, Firefox extensions (coming soon), node.js, and native mobile apps (coming soon). Because freedom.js apps are just JavaScript, they can be distributed as packages on an app store or hosted on static web servers. 
+
 # About
 * [Overview] (wiki/Overview)
 * [Applications] (wiki/Applications)
 * [Research] (wiki/Research)
 * [Who We Are] (wiki/Who-We-Are)
+* [FAQ] (wiki/FAQ)
 
 # Tutorials
 1. [Getting Started] (wiki/Tutorial:-Getting-Started)
@@ -21,6 +24,7 @@
 * [freedom.js Manifest Format] (wiki/Manifest-Files)
 * [The freedom.js API] (wiki/FreeDOM-Code-Reference)
 * [Debugging] (wiki/Debugging)
+* [Common Issues] (wiki/Common-Issues)
 
 # Internals
 * [Working on freedom.js] (wiki/Compiling-freedom.js)
