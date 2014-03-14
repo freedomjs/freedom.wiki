@@ -19,12 +19,11 @@
 9. [Using your app in other environments] (wiki/Tutorial:-Cross-Platform) - e.g. node.js, Firefox/Chrome extensions, mobile
 10. [Write your own API provider] (wiki/Tutorial:-Custom-Provider)
 
-
-# References
-* [freedom.js Manifest Format] (wiki/Manifest-Files)
-* [The freedom.js API] (wiki/FreeDOM-Code-Reference)
-* [Debugging] (wiki/Debugging)
+# Developer References
 * [Common Issues] (wiki/Common-Issues)
+* [Manifest Format] (wiki/Manifest-Files)
+* [freedom.js API] (wiki/FreeDOM-Code-Reference)
+* [Debugging] (wiki/Debugging)
 
-# Internals
+# Contributing to freedom.js
 * [Working on freedom.js] (wiki/Compiling-freedom.js)
