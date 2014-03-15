@@ -1,19 +1,16 @@
 Here are a list of projects currently using freedom.js. Add yourself to this list. You know you want to
 
 <img src="http://netlab.cs.washington.edu/wp-content/uploads/2013/10/uproxy.png" alt="uProxy logo" width="200px"/>
-### uProxy
+### uProxy ([https://uproxy.org] (https://uproxy.org))
 uProxy is a browser extension that lets users share alternative more secure routes to the Internet. It's like a personalized VPN service that you set up for yourself and your friends. uProxy helps users protect each other from third parties who may try to watch, block, or redirect users’ Internet connections.
-* [https://uproxy.org] (https://uproxy.org)
 * [Source Code] (https://github.com/UWNetworksLab/UProxy)
 
-### File Drop
+### File Drop ([http://filedrop.freedomjs.org] (http://filedrop.freedomjs.org))
 File Drop lets you easily share files with your friends. Just drop the file into the page and your browser immediately become a server for that file. Share your unique URL to serve that file to friends directly in true P2P fashion.
-* [http://filedrop.freedomjs.org] (http://filedrop.freedomjs.org)
 * [Source Code] (https://github.com/freedomjs/freedom/tree/master/demo/filedrop)
 
-### freedom.js Chat
+### freedom.js Chat ([http://chat.freedomjs.org] (http://chat.freedomjs.org))
 freedom.js chat is simple anonymous global chatroom. Just load the page, get assigned a random name, and start chatting with other freedom.js users.
-* [http://chat.freedomjs.org] (http://chat.freedomjs.org)
 * [Source Code] (https://github.com/freedomjs/freedom/tree/master/demo/chat)
 
 ### InstaCDN
