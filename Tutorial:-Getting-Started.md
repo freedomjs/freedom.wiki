@@ -7,4 +7,4 @@ See how *freedom.js* superpowers your web app, without worrying about specific n
 - Code against a high-level API, giving you access to abstractions like a user, friends on their social network, a binary network stream between users, and a key-value store. Want to use a different social network? No problem! Our plug-and-play API providers let you swap out the implementations behind the freedom.js interface, allowing your application to support multiple social networks, storage systems, and network stacks without changing your application code. [Link](Tutorial:-Custom-Provider)
 - Safely link to other developers' code. When you host your freedom.js modules on the Web, any developer can link their app to your code, forming dynamic dependencies that are strongly isolated at runtime.
 
-> Note. Most tutorials are not yet completed. While we work on these tutorials, please feel free to [email us](mailto:freedom@cs.washington.edu).
+> Note. Most tutorials are not yet completed. While we work on these tutorials, please feel free to [email us](mailto:info@freedomjs.org).
