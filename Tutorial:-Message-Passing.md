@@ -5,7 +5,9 @@ The source code for this tutorial can be found here:
 
 ![screenshot](http://freedomos.org/img/tutorial/counter.png)
 
-### TO COMPLETE
+> Note. Most tutorials are not yet completed. While we work on these tutorials, please feel free to [email us](mailto:info@freedomjs.org).
+
+### TO COMPLETE. REST IS JUNK
 
     HIGH-LEVEL DIAGRAM HERE
     index.html <=> manifest.json
