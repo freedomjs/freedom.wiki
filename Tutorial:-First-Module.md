@@ -53,8 +53,7 @@ You can also find a compiled version of the library [here] (https://homes.cs.was
 ### Run it!
 The easiest way to run the demo is by cloning the [`freedom.js`](https://github.com/UWNetworksLab/freedom) repository. From the base directory, run:
 
-    make
-    python -m SimpleHTTPServer
+    grunt demo
 
 Then navigate to **http://localhost:8000/demo/counter** on your browser. This will compile *freedom.js* and start a local web server. If you want to do this yourself, remember to point your `index.html` script tags to the right place.
 
