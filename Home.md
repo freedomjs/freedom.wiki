@@ -21,6 +21,7 @@
 
 # Developer References
 * [Common Issues] (wiki/Common-Issues)
+* [Existing API Providers](wiki/Existing-API-Providers)
 * [Manifest Format] (wiki/Manifest-Files)
 * [freedom.js API] (wiki/FreeDOM-Code-Reference)
 * [Debugging] (wiki/Debugging)
