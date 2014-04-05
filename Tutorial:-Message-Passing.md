@@ -5,7 +5,7 @@ The source code for this tutorial can be found here:
 
 ![screenshot](http://freedomos.org/img/tutorial/counter.png)
 
-> Note. Most tutorials are not yet completed. While we work on these tutorials, please feel free to [email us](mailto:info@freedomjs.org).
+> Note. Most tutorials are not yet completed. While we work on these tutorials, please feel free to [email us](mailto:freedomjs-admin@googlegroups.com).
 
 ### TO COMPLETE. REST IS JUNK
 
