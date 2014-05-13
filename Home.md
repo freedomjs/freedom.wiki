@@ -29,3 +29,4 @@
 
 # Contributing to freedom.js
 * [Working on freedom.js] (wiki/Compiling-freedom.js)
+* [Publishing freedom.js] (wiki/publishing)
