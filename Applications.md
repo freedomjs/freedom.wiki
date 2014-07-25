@@ -9,6 +9,10 @@ uProxy is a browser extension that lets users share alternative more secure rout
 File Drop lets you easily share files with your friends. Just drop the file into the page and your browser immediately become a server for that file. Share your unique URL to serve that file to friends directly in true P2P fashion.
 * [Source Code] (https://github.com/freedomjs/freedom/tree/master/demo/filedrop)
 
+### Blizi
+A social network for sharing and reviewing publications.
+* [Source Code] (https://github.com/UWNetworksLab/researchreviews)
+
 ### freedom.js Chat ([http://chat.freedomjs.org] (http://chat.freedomjs.org))
 freedom.js chat is simple anonymous global chatroom. Just load the page, get assigned a random name, and start chatting with other freedom.js users.
 * [Source Code] (https://github.com/freedomjs/freedom/tree/master/demo/chat)
@@ -20,3 +24,4 @@ InstaCDN is a library that lets you automatically peer-to-peer-ify your webpage.
 ### Agora
 BitTorrent Sync, built for the browser. Open source, completely P2P, no native software. Under development and unstable.
 * [Source Code] (https://github.com/UWNetworksLab/agora)
+
