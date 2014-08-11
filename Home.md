@@ -26,6 +26,7 @@
 * [freedom.js API] (wiki/FreeDOM-Code-Reference)
 * [Debugging] (wiki/Debugging)
 * [Testing providers] (wiki/Provider-Testing)
+* [Logging] (wiki/Logging)
 
 # Contributing to freedom.js
 * [Working on freedom.js] (wiki/Compiling-freedom.js)
