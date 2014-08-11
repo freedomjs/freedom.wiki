@@ -20,6 +20,8 @@ Valid values are 'debug', 'info', 'log', 'warn', and 'error'.
 
 To change the behavior of logging, for instance to send logs back to your server for storage, to write custom filtering, or to otherwise modify the logging behavior of freedom.js, you will write a custom logging provider.
 
-Loggers implement the ```core.logger``` interface, which specifies the debug, info, log, warn, and error methods for handling different severity of log messages. In addition, each of these methods is provided a source argument, specifying where within the application the message originated.
+Loggers implement the ```core.logger``` [interface](https://github.com/freedomjs/freedom/blob/18709455cc0af7063d704cd94df2ba4c494e734e/interface/core.js#L417), which specifies the debug, info, log, warn, and error methods for handling different severity of log messages. In addition, each of these methods is provided a source argument, specifying where within the application the message originated.
 
 To install a new logger, you can override the built-in core.logger through the privileged ```freedomcfg``` operation.
+
+The provided [console logger](https://github.com/freedomjs/freedom/blob/master/providers/core/logger.console.js) is a reasonable starting point for most logging implementations.
