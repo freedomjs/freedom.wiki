@@ -4,6 +4,18 @@
 
 ## Filtering logging output
 
+Can be done by specifying a debug level at the point of freedom inclusion. This is done via the ```debug``` key in the configuration json object, and looks something like:
+
+```html
+<script type='text/javascript' src='freedom.js' data-manifest='manifest.json'>
+{
+  'debug': 'log'
+}
+</script>
+```
+
+Valid values are 'debug', 'info', 'log', 'warn', and 'error'.
+
 ## Custom Logging providers
 
 To change the behavior of logging, for instance to send logs back to your server for storage, to write custom filtering, or to otherwise modify the logging behavior of freedom.js, you will write a custom logging provider.
