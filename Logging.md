@@ -17,6 +17,8 @@ logger.log('My message', objects_are_okay_too);
 
 Supported levels include ```debug```,```info```,```log```,```warn```, and ```error```.
 
+The [Chat demo](https://github.com/freedomjs/freedom/blob/master/demo/chat/main.js) provides an example of custom logging.
+
 ## Filtering logging output
 
 Can be done by specifying a debug level at the point of freedom inclusion. This is done via the ```debug``` key in the configuration json object, and looks something like:
