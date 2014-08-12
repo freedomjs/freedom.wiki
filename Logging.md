@@ -1,6 +1,19 @@
 # Logging
 
 ## Logging from your module
+A logger can be retrieved as
+```js
+var logger;
+freedom.core().getLogger('My Logger').then(function(log) { logger = log; });
+```
+The getLogger function is a promise which is guaranteed to resolve immediately, which means it will be active on the next tick, since promises are always scheduled on the next run of the main event loop.
+
+Once the logger exists, logging can be performed by calling
+```js
+logger.log('My message', objects_are_okay_too);
+```
+
+Supported levels include ```debug```,```info```,```log```,```warn```, and ```error```.
 
 ## Filtering logging output
 
