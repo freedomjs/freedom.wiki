@@ -1,3 +1,5 @@
+This document discusses conventions for consuming freedom.js APIs. For conventions around exporting an API from your freedom module, see [Provider Interface](wiki/../freedom.js-structure:-Provider-Interface) documentation
+
 The client interface for freedom.js is referred to in code as a [Proxy](https://github.com/freedomjs/freedom/blob/master/src/port-proxy.js). The
 proxy takes an API definition from the [API Registry](wiki/../freedom.js-structure:-API-Registry), or as defined in a
 module manifest, and instantiates an object accessible to module code
