@@ -99,7 +99,7 @@ interface, you can do so through a close call with no arguments:
 iface.close();
 ```
 
-Listening for Closure
+Listening for Lifetime Events
 ----
 In order to determine if the remote side of the interface has closed a
 proxy, you can either reactively handle errors on subsequent methods, or
