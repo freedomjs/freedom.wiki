@@ -1,5 +1,6 @@
 Manifest files are JSON files that FreeDOM uses to collect information about your app and the permissions it requires.  At the core level, a manifest file looks like this:
 
+```javascript
     {
       "name": "My First App",
       "description": "This app is awesome"
@@ -7,6 +8,7 @@ Manifest files are JSON files that FreeDOM uses to collect information about you
         "script": "myScript.js"
       }
     }
+```
 
 There are optional parameters that can be specified but this is the bare-bones manifest that every app needs.  A full list of possible options is listed below:
 
@@ -16,23 +18,30 @@ There are optional parameters that can be specified but this is the bare-bones m
 
 **Example:**
 
+```javascript
     "name": "Application Name"
+```
 
 ## description
 (required) A description of the application you are writing.
 
 **Example:**
 
+```javascript
     "description": "This is my app"
+```
 
 ## app
 (required) This specifies the code for FreeDOM to run
 
 **Example:**
 
+
+```javascript
     "app" {
       ...
     }
+```
 
 This option also requires the script sub-option described below.
 
@@ -41,24 +50,43 @@ This option also requires the script sub-option described below.
 
 **Example:**
 
+```javascript
     "script": "path/to/script.js"
+```
 
 ## permissions
 This specifies the permissions that the app requires.  Here, any required modules should be specified.  The example code below specifies an app that requires storage and identity permissions.
 
 **Example:**
 
+
+```javascript
     "permissions": [
         "storage", "identity"
     ]
+```
 
 ## dependencies
 This specifies any dependent apps that need to be loaded in order for the app to work properly.  This allows for modularization of code.
 
 **Example:**
 
+```javascript
     "dependencies": {
       "moduleName": "path/to/module.json"
     }
+```
 
 Notice that the dependencies point to the manifest file and not the script itself.
+
+## constraints
+This key is used to define module constraints, specifically on how this module handles its global namespace, and its ability to be stopped and resumed. The constraints dictionary currently has two keys, isolation and placement. Isolation can be one of ```always```, ```app```, or ```never```, and defaults to ```always```. This specifies that if the module is a dependant of multiple other modules, should they all be in separate global namespaces (```always``` isolated), should all references within one app be merged together, or should all references to the module use a single namespace (```never``` isolated). Placement specifies how tolerant the module is to being torn down and resumed. The three possible values are ```local```, ```stable```, and ```redundant```, and the key defaults to ```local```.  When local the system will attempt to place the module as close to the code which interacts with it as possible, when ```stable``` is specified, the system will instead attempt to place it in a context where it can have as stable of a lifetime as possible. ```redundant``` may potentially instantiate the module in multiple runtimes to ensure that an instance is always running
+
+**Example:**
+
+```javascript
+    "constraints": {
+      "isolation": "never",
+      "placement": "local"
+    }
+```
