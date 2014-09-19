@@ -123,7 +123,7 @@ The provides key allows the module to specify which APIs it wants to export. The
 ## Default
 The default key allows a module to specify how it wants to export its interface if no specific API is agreed upon between the consumer and producer. This is used in order to allow the root freedom.js module (the one included by a page) to export a custom API, and to allow developers to suggest the public-facing API for a module.
 
-***Example:**
+**Example:**
 
 ```javascript
     "default": "chat"
