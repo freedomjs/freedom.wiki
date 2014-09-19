@@ -1,6 +1,6 @@
 freedom.js provides several distinct services to applications, including managing isolation, delivery, and lifetime. To manage this complexity, the internal structure of freedom.js is broken up into distinct classes. Here we explain the purpose and implementation of the distinct pieces which are combined to form freedom.js
 
-* [Resource Manager](freedom-structure-resources) - File Resolution and Loading
+* [Resource Manager](freedom.js-structure:-Resource-Manager) - File Resolution and Loading
 * [Client API](freedom-structure-proxy) - The API exposed to modules
 * [Provider API](freedom-structure-provider) - Exposing a class as a module
 * [Module Environment](freedom-structure-environment) - Prepares a new module for user code
