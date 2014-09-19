@@ -28,8 +28,55 @@ Asynchronous Methods
 freedom.js currently requires all methods in your implementation to use the same return style, and allows you to choose one of three options:
 
 * Synchronous
+
+    In a synchronous API, your class is able to respond to method requests synchronously, by returning an appropriate value. For example, consider a simple calculator API:
+
+    ```javascript
+        "calculator": {
+          "add": {"type": "method", "value": ["number", "number"], "ret": "number"}
+        }
+    ```
+
+    A synchronous Implementation of this API would look look like this:
+
+    ```javascript
+        var Calculator = function() {
+        }
+        Calculator.prototype.add = function(a, b) {
+          return a + b;
+        }
+        freedom.calculator.provideSynchronous(Calculator);
+    ```
+
 * Callback Asynchronous
+
+    In a callback style API, methods will be passed an extra callback, which can be called when processing is complete. In the calculator example above, the callback API would be implemented as follows:
+
+    ```javascript
+        var Calculator = function() {
+        }
+        Calculator.prototype.add = function(a, b, callback) {
+          // at some point later when result is ready:
+          callback(a + b);
+        }
+        freedom.calculator.provideAsynchronous(Calculator);
+    ```
+
 * Promise Asynchronous
+
+    Promises provide a newer model for asynchronous semantics in javascript which are rapidly being adopted by many projects. In the promise model, methods return a promise, an object which will later call attached callback functions with the resulting value. The promise-based implementation of the calculator provider looks like this:
+
+    ```javascript
+        var Calculator = function() {
+        }
+        Calculator.prototype.add = function(a, b) {
+          return new Promise(function(resolve, reject) {
+            // At some point later
+            resolve(a, b);
+          });
+        }
+        freedom.calculator.providePromises(Calculator);
+    ```
 
 Registering your API
 ------
