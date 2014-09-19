@@ -67,13 +67,16 @@ This specifies the permissions that the app requires.  Here, any required module
 ```
 
 ## dependencies
-This specifies any dependent apps that need to be loaded in order for the app to work properly.  This allows for modularization of code.
+This specifies any dependent apps that need to be loaded in order for the app to work properly.  This allows for modularization of code. Dependencies are specified with the module to load, the URL where the manifest for the module, and the API to use to talk with the module if a specific API is needed.
 
 **Example:**
 
 ```javascript
     "dependencies": {
-      "moduleName": "path/to/module.json"
+      "moduleName": {
+        "url": "path/to/module.json",
+        "api": "social"
+      }
     }
 ```
 
@@ -115,4 +118,13 @@ The provides key allows the module to specify which APIs it wants to export. The
 
 ```javascript
     "provides": ["chat"]
+```
+
+## Default
+The default key allows a module to specify how it wants to export its interface if no specific API is agreed upon between the consumer and producer. This is used in order to allow the root freedom.js module (the one included by a page) to export a custom API, and to allow developers to suggest the public-facing API for a module.
+
+***Example:**
+
+```javascript
+    "default": "chat"
 ```
