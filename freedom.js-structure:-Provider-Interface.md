@@ -18,8 +18,18 @@ to denote completion.
 Defining an API
 ------
 
+Some APIs are defined by freedom.js itself, namely [Social](https://github.com/freedomjs/freedom/blob/master/interface/social.js), [Transport](https://github.com/freedomjs/freedom/blob/master/interface/transport.js), and [Storage](https://github.com/freedomjs/freedom/blob/master/interface/storage.js) - common concepts that we have found to provide useful abstractions across many implementations.
+
+Other modules may have an interface that is specific to the logic of your application. For these, you will define a custom API declaratively in your module's [manifest file](Manifest-Files).
+
 Asynchronous Methods
 ------
+
+freedom.js currently requires all methods in your implementation to use the same return style, and allows you to choose one of three options:
+
+* Synchronous
+* Callback Asynchronous
+* Promise Asynchronous
 
 Registering your API
 ------
