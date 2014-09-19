@@ -90,3 +90,20 @@ This key is used to define module constraints, specifically on how this module h
       "placement": "local"
     }
 ```
+
+## API
+The API key is used to export a custom API interface from this module that other modules can consume.
+The API dictionary maps an API name to its definition, using the same json specification language used by built in APIs.  These definitions can be thought of as the specification of a class, with keys mapping to properties and methods, and their values defining the arguments and return values of those fields.
+
+**Example:**
+
+```javascript
+    "api": {
+      "chat": {
+        "send": {"type": "method", "value": ["string", "string"]},
+        "recv-status": {"type": "event", "value": "string"},
+      }
+    }
+```
+
+This example defines the ```chat``` api, which has a method, ```send```, which takes two arguments (in this case the destination and message). The API also specifies an event, ```recv-status```, which may be emitted by the API, which will have a string value. Information on providing and consuming such an API are documented in the [Producer](wiki/../freedom.js-structure:-Provider-Interface) and [Client](wiki/../freedom.js-structure:-Proxy-Interface) API sections, respectively.
