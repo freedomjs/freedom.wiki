@@ -106,4 +106,13 @@ The API dictionary maps an API name to its definition, using the same json speci
     }
 ```
 
-This example defines the ```chat``` api, which has a method, ```send```, which takes two arguments (in this case the destination and message). The API also specifies an event, ```recv-status```, which may be emitted by the API, which will have a string value. Information on providing and consuming such an API are documented in the [Producer](wiki/../freedom.js-structure:-Provider-Interface) and [Client](wiki/../freedom.js-structure:-Proxy-Interface) API sections, respectively.
+This example defines the ```chat``` api, which has a method, ```send```, which takes two arguments (in this case the destination and message). The API also specifies an event, ```recv-status```, which may be emitted by the API, which will have a string value. Information on providing and consuming such an API are documented in the [Provider](wiki/../freedom.js-structure:-Provider-Interface) and [Client](wiki/../freedom.js-structure:-Proxy-Interface) API sections, respectively.
+
+## Provides
+The provides key allows the module to specify which APIs it wants to export. These may be either built in APIs, with well-known names, or custom APIs defined in the [API](#api) key.
+
+**Example:**
+
+```javascript
+    "provides": ["chat"]
+```
