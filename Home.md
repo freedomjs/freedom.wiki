@@ -23,7 +23,7 @@
 * [Common Issues] (wiki/Common-Issues)
 * [Existing API Providers](wiki/Existing-API-Providers)
 * [Manifest Format] (wiki/Manifest-Files)
-* [freedom.js API] (wiki/freedom.js-structure:-Proxy-Interface)
+* [freedom.js API] (wiki/freedom.js-structure:-Consumer-Interface)
 * [Debugging] (wiki/Debugging)
 * [Testing providers] (wiki/Provider-Testing)
 * [Logging] (wiki/Logging)
