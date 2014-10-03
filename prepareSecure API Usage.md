@@ -15,3 +15,17 @@ For example, in the standard XMPP starttls flow users of a core.tcpsocket would 
 prepareSecure was implemented as a workaround for issues in chrome.sockets.tcp.setPaused.  The Chrome team is investigating how to fix setPaused in https://code.google.com/p/chromium/issues/detail?id=403076.  Once this is resolved and new versions of Chrome are available, the prepareSecure method can be removed.
 
 Calling prepareSecure for non-Chrome sockets (e.g. freedom-for-firefox or freedom-for-node) is safe to do and will have no effect.
+
+Usage
+---
+```javascript
+socket.connect(host, port).then(function() {
+  socket.once('onData', function() {
+    socket.secure();
+  });
+  // prepareSecure must be called one 'message' before secure(), to
+  // provide an alert to the underlying system that it may need to pause
+  // its read loop.
+  return socket.prepareSecure();
+});
+```
