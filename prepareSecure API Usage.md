@@ -1,6 +1,7 @@
 In order to make secure sockets on Chrome, users of Freedom's core.tcpsocket API must make use of the .prepareSecure method.  prepareSecure works in Chrome by setting a socket to be paused after the next read, so that the tcpsocket .secure method can be called following the read.
 
 For example, in the standard XMPP starttls flow users of a core.tcpsocket would do the following:
+
 1. Create a core.tcpsocket object
 2. Call .connect on the socket to connect to the XMPP server.  Note that when using secure sockets, the socket must be connected using a domain name and not an IP address.
 3. Write an init XMPP stream message to the socket.
