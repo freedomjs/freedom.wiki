@@ -45,7 +45,7 @@ freedom.js currently requires all methods in your implementation to use the same
         Calculator.prototype.add = function(a, b) {
           return a + b;
         }
-        freedom.calculator.provideSynchronous(Calculator);
+        freedom.calculator().provideSynchronous(Calculator);
     ```
 
 * Callback Asynchronous
@@ -59,7 +59,7 @@ freedom.js currently requires all methods in your implementation to use the same
           // at some point later when result is ready:
           callback(a + b);
         }
-        freedom.calculator.provideAsynchronous(Calculator);
+        freedom.calculator().provideAsynchronous(Calculator);
     ```
 
 * Promise Asynchronous
@@ -75,7 +75,7 @@ freedom.js currently requires all methods in your implementation to use the same
             resolve(a, b);
           });
         }
-        freedom.calculator.providePromises(Calculator);
+        freedom.calculator().providePromises(Calculator);
     ```
 
 Registering your API
