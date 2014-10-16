@@ -2,7 +2,7 @@ freedom.js provides several distinct services to applications, including managin
 
 * [Resource Manager](wiki/../freedom.js-structure:-Resource-Manager) - File Resolution and Loading
 * [Consumer API](wiki/../freedom.js-structure:-Consumer-Interface) - The API exposed to modules
-* [Provider API](freedom-structure-provider) - Exposing a class as a module
+* [Provider API](wiki/../freedom.js-structure:-Provider-Interface) - Exposing a class as a module
 * [Module Environment](freedom-structure-environment) - Prepares a new module for user code
 * [Module Interface](freedom-structure-module) - Handles Message passing and linking between modules
 * [Module Policy](freedom-structure-policy) - Decides when to reuse or create module instances
