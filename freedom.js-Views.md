@@ -14,10 +14,17 @@
 
 ## Proposal:
 ### Internal (within freedom module) API:
+This is the proposal for the methods and interface that module developer would have access to. In particular, they will declaratively specify the files contained in a view within a "views" section of the module manifest, and then ask to show and hide views by name through the ```core.view``` API. The difference from the 0.5/0.6 API proposed is twofold:
+
+1. ```view.open``` and ```view.show``` are merged into a single command. The filename is not specified in both the manifest and open method, but just in the manifest.
+2. ```view.isSecure``` is added to inform the module developer about the condition of the communication channel to the view.
+
+The argument passed to ```view.show``` represents a view key listed in the views section of the manifest, as shown in the following example:
+
 ```javascript
-view.show('name').then(...)
-view.isSecure('name').then(...)
-view.close('name').then(...)
+view.show('myView').then(...)
+view.isSecure('myView').then(...)
+view.close('myView').then(...)
 ```
 Where the view is named in the manifest:
 ```javascript
@@ -31,6 +38,8 @@ Where the view is named in the manifest:
   }
 }
 ```
+
+Any number of files may be specified in the files array, this declarative listing allows the freedom.js system to properly migrate files to appropriate origins when needed. Files can be referenced by standard relative paths within the view. When a view is opened, the html file specified as the 'main' entry point will be loaded in a document object of some form - a window or iframe.
 
 ### External (outside of module) API:
 When instantiating freedom.js, a view handler can be provided:
@@ -52,7 +61,7 @@ freedom('manifest.json', {
 }).then(...)
 ```
 
-Messages posted to the handler must be relayed to the window of the page (via postMessage), and messages from the page must be passed to the postMessage function received in the open call.
+Messages posted to the handler must be relayed to the window of the page (via window.postMessage), and messages from the page must be passed to the postMessage function received in the open call.
 
 Messages will be opaque to the page - the view library will wrap messages from the module such that actual content is not passed through this channel, but instead only signalling messages will be used to establish direct communication. If freedom.js assesses that these guarantees cannot be met, the return form of the ```isSecure``` function will be false, allowing the module to communicate to the user that it has not been loaded in a safe environment for sensitive data entry that should not be shared with the page.
 
