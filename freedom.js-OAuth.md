@@ -8,6 +8,8 @@
 * For special cases, an application developer should be able to specify a core.oauth provider to customize the user experience of the oAuth flow.
 
 ## Usage
-
+```javascript
+Fill
+```
 
 ## Custom core.oauth providers
