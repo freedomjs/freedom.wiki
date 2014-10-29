@@ -18,7 +18,7 @@ freedom.js manifest:
 Code:
 ```javascript
 var oauth = freedom["core.oauth"]();
-oauth.chooseRedirectURI([
+oauth.chooseRedirectUri([
   "http://localhost/", 
   "http://remotehost.com/"
 ]).then(function(result) {
@@ -34,4 +34,13 @@ oauth.chooseRedirectURI([
 });
 ```
 
+There are two key methods in ```core.oauth```. 
+```chooseRedirectUri``` will take a list of registered redirectURIs for the application and choose one that is compatible with the current runtime platform. (e.g. Chrome apps must register a redirect URI of the form https://<app-id>.chromiumapp.com/*). If no options work, it will reject with an error.
+
+```initiateAuthFlow``` will take a url that initiates an oAuth flow and return the responseUrl containing the access token. Within the core.oauth provider, we will expose a browser window and allow a user to sign in. When the oAuth flow completes, the promise will fulfill with the returned responseUrl.
+
 ## Custom core.oauth providers
+In order to support custom oAuth user experiences, we allow an application developer to specify a custom core.oauth provider. 
+```javascript
+Exists, still needs to be described
+```
