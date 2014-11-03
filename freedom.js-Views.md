@@ -44,20 +44,20 @@ Each view has two fields, "main" and "files". The resource specified in "main" w
 ### External (outside of module) API:
 When instantiating freedom.js, a view handler can be provided:
 ```javascript
-var myViewHandler = {
-  onOpen: function(id, page, resources, postMessage) {
+var myViewHandler = function() {
+  this.onOpen = function(id, page, resources, postMessage) {
     ...
-  },
-  onMessage: function(id, message) {
+  };
+  this.onMessage = function(id, message) {
     ...
-  }
-  onClose: function(id) {
+  };
+  this.onClose = function(id) {
     ...
-  }
-}.
+  };
+};
 
 freedom('manifest.json', {
-  viewHandler: myViewHandler
+  view: myViewHandler
 }).then(...)
 ```
 
