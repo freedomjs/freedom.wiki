@@ -88,17 +88,19 @@ Closing
 Closing can be accomplished through the close method. Any subsequent methods
 on the instance will result in errors that it is not connected.
 ```javascript
-consumer = iface();
+var instance = freedom.social();
 // Deallocate the consumer.
-iface.close(consumer);
+freedom.social.close(instance);
 ```
 
 Alternatively, if you will no longer use the interface, and want to tell
 freedom.js that it is okay to fully stop the module providing that
-interface, you can do so through a close call with no arguments:
+interface, you can do so through a close call with no arguments. This is the
+explicit user action needed to deallocate the web worker or module context of
+the provider, assuming that it has no consumers left.
 ```javascript
 // Close the entire interface, and remote provider context.
-iface.close();
+freedom.social.close();
 ```
 
 Listening for Lifetime Events
@@ -108,15 +110,15 @@ consumer, you can either reactively handle errors on subsequent methods, or
 proactively register a handler to alert you when the consumer has been
 deallocated.
 ```javascript
-iface.onClose(proxy, function() {
-  // Handle closure of a consumer.
+freedom.social.onClose(instance, function() {
+  // Handle closure of a consumer instance.
 });
 ```
 
 You can likewise determine if the remote module has closed of its own accord
 by registering a generic onClose handler.
 ```javascript
-iface.onClose(function() {
+freedom.social.onClose(function() {
   // Handle closure of the entire interface.
 });
 ```
@@ -128,7 +130,7 @@ errors in the handler, or other abnormal conditions other than an explicit
 ```close()``` call which has resulted in the consumer failing, you can also
 register an ```onError``` handler:
 ```javascript
-iface.onError(function() {
+freedom.social.onError(function() {
   // Handle Errors associated with the interface.
 });
 ```
