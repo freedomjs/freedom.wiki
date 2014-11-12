@@ -45,7 +45,7 @@ Each view has two fields, "main" and "files". The resource specified in "main" w
 When instantiating freedom.js, a view handler can be provided:
 ```javascript
 var myViewHandler = function() {
-  this.onOpen = function(id, page, resources, postMessage) {
+  this.onOpen = function(id, name, page, resources, postMessage) {
     ...
   };
   this.onMessage = function(id, message) {
