@@ -48,7 +48,7 @@ In the text content of the script tag, we can specify a JSON object of options. 
 
 Remember to point the script tag to the proper paths! The paths above reflect the configuration when a web server is serving from the base directory of the [`freedom.js`](https://github.com/UWNetworksLab/freedom) repository.
 
-You can also find a compiled version of the library [here] (https://homes.cs.washington.edu/~wrs/freedom.js) or [compile it] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM) yourself from this repository. 
+You can also find a compiled version of the library [here] (http://freedomjs.org/dist/freedom/latest/freedom.js) or [compile it] (/UWNetworksLab/freedom/wiki/Compiling-FreeDOM) yourself from this repository. 
 
 ### Run it!
 The easiest way to run the demo is by cloning the [`freedom.js`](https://github.com/UWNetworksLab/freedom) repository. From the base directory, run:
