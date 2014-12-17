@@ -1,8 +1,7 @@
 *freedom.js* lets you build powerful portable web app backends without worrying about the complex distributed systems problems in a typical web framework. You can write your entire application using core client-side technologies you're already familiar with: HTML, JavaScript, and MVC frameworks. Ship the code using a static web server and we'll do the rest! 
 
 We'll start with making a simple Hello World app: Counter.
-The source code for this tutorial can be found here:  
-[Repository-00](https://github.com/UWNetworksLab/freedom/tree/master/demo/counter)
+The source code for this tutorial can be found [in this repository](https://github.com/freedomjs/freedom/tree/master/demo/counter).
 
 ![screenshot](http://freedomos.org/img/tutorial/counter.png)
 
@@ -55,7 +54,7 @@ The easiest way to run the demo is by cloning the [`freedom.js`](https://github.
 
     grunt demo
 
-Then navigate to **http://localhost:8000/demo/counter** on your browser. This will compile *freedom.js* and start a local web server. If you want to do this yourself, remember to point your `index.html` script tags to the right place.
+Then navigate to **http://localhost:8000/demo/counter** on your browser. This will compile *freedom.js* and start a local web server (note that freedom.js apps cannot be loaded from file:// due to various security policies). If you want to do this yourself, remember to point your `index.html` script tags to the right place.
 
 ### Next Page 
 [1. Message Passing] (/UWNetworksLab/freedom/wiki/1.-Message-Passing) - Adding message passing interfaces
