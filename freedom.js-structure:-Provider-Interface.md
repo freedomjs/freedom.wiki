@@ -84,3 +84,7 @@ freedom.js currently requires all methods in your implementation to use the same
 
 Registering your API
 ------
+
+To export a custom API from your module that others can consume, you add the API definition to your
+[manifest](Manifest-Files#api). Your module should then define which javascript factory or class should
+be used by the freedom.js system to provide the exported functionality. This is done by registering with one of the three styles in the previous section, depending on the convention you use for handling asynchronous calls.
