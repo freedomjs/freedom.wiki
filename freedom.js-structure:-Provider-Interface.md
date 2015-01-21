@@ -33,7 +33,11 @@ freedom.js currently requires all methods in your implementation to use the same
 
     ```javascript
         "calculator": {
-          "add": {"type": "method", "value": ["number", "number"], "ret": "number"}
+          "add": {
+            "type": "method",
+            "value": ["number", "number"],
+            "ret": "number"
+          }
         }
     ```
 
