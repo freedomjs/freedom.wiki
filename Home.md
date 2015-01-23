@@ -2,7 +2,6 @@
 
 # About
 * [Overview] (wiki/Overview)
-* [Architecture] (wiki/Architecture)
 * [Applications] (wiki/Applications)
 * [Research] (wiki/Research)
 * [Who We Are] (wiki/Who-We-Are)
