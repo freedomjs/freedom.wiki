@@ -1,4 +1,4 @@
-Some protocols (e.g. XMPP) use STARTSSL to upgrade to secure mid-connection. In order to make these secure sockets on Chrome, users of Freedom's core.tcpsocket API must make use of the .prepareSecure method. prepareSecure works in Chrome by setting a socket to be paused after the next read, so that the tcpsocket .secure method can be called following the read.
+Some protocols (e.g. XMPP, but *not* HTTP) use STARTSSL to upgrade to secure mid-connection. In order to make these secure sockets on Chrome, users of Freedom's core.tcpsocket API must make use of the .prepareSecure method. prepareSecure works in Chrome by setting a socket to be paused after the next read, so that the tcpsocket .secure method can be called following the read.
 
 For example, in the standard XMPP starttls flow users of a core.tcpsocket would do the following:
 
