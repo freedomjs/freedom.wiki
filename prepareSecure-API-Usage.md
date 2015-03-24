@@ -12,7 +12,7 @@ For example, in the standard XMPP starttls flow users of a core.tcpsocket would 
 8. Call secure on the socket
 9. Now the socket has been upgraded to use a TLS connection
 
-prepareSecure was implemented as a workaround for issues in chrome.sockets.tcp.setPaused.  The Chrome team is investigating how to fix setPaused in https://code.google.com/p/chromium/issues/detail?id=403076.  Once this is resolved and new versions of Chrome are available, the prepareSecure method can be removed.
+prepareSecure was implemented as a workaround for issues in chrome.sockets.tcp.setPaused.  The Chrome team is investigating how to fix setPaused in https://code.google.com/p/chromium/issues/detail?id=467677.  Once this is resolved and new versions of Chrome are available, the prepareSecure method can be removed.
 
 Calling prepareSecure for non-Chrome sockets (e.g. freedom-for-firefox or freedom-for-node) is safe to do and will have no effect.
 
