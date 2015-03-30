@@ -3,12 +3,16 @@
 ## Logging from your module
 A logger can be retrieved as
 ```js
+var logger = freedom.core.getLoggerSync('my Logger');
+```
+
+or, by using the standard freedom idiom of:
+```js
 var logger;
 freedom.core().getLogger('My Logger').then(function(log) {
   logger = log;
 });
 ```
-The getLogger function is a promise which is guaranteed to resolve immediately, which means it will be active on the next tick, since promises are always scheduled on the next run of the main event loop.
 
 Once the logger exists, logging can be performed by calling
 ```js
