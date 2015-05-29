@@ -57,4 +57,4 @@ The easiest way to run the demo is by cloning the [`freedom.js`](https://github.
 Then navigate to **http://localhost:8000/demo/counter** on your browser. This will compile *freedom.js* and start a local web server (note that freedom.js apps cannot be loaded from file:// due to various security policies). If you want to do this yourself, remember to point your `index.html` script tags to the right place.
 
 ### Next Page 
-[1. Message Passing] (/UWNetworksLab/freedom/wiki/1.-Message-Passing) - Adding message passing interfaces
+[1. Message Passing] (/freedomjs/freedom/wiki/1.-Message-Passing) - Adding message passing interfaces
