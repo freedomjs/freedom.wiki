@@ -68,4 +68,4 @@ Then navigate to **http://localhost:8000/demo/texteditor/01** on your browser. T
 ### Debuggin
 
 ### Next Page 
-[2. Module Dependencies] (/UWNetworksLab/freedom/wiki/2.-Module-Dependencies) - Adding a child module
+[2. Module Dependencies] (/freedomjs/freedom/wiki/Tutorial:-Module-Dependencies) - Adding a child module
