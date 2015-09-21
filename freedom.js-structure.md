@@ -11,4 +11,4 @@ freedom.js provides several distinct services to applications, including managin
 * [Message Hub](freedom-structure-hub) - The Message router between freedom.js components
 * [API Registry](freedom-structure-api) - Registration and lookup of APIs and providers
 * [Packaging](freedom-structure-packaging) - Creation of freedom.js from these classes.
-* [Module cleanup](freedom.js-structure:-module-cleanup) - clean teardown of freedom.js modules
+* [Module cleanup](wiki/../freedom.js-structure:-module-cleanup) - clean teardown of freedom.js modules
