@@ -31,4 +31,4 @@
 # Contributing to freedom.js
 * [freedom.js structure] (wiki/freedom.js-structure)
 * [Working on freedom.js] (wiki/Compiling-freedom.js)
-* [Publishing freedom.js] (wiki/publishing)
+* [Publishing freedom.js modules] (wiki/Publishing-freedom.js-modules)
