@@ -1,0 +1,7 @@
+So you've worked hard and made a freedom.js-powered module, enabling some nifty functionality for users or perhaps supporting some larger project. What's next? How do you share it with the world? There's no universal answer, but here are some typical options:
+
+- If your work is open source, release the source in a repository somewhere (here on GitHub, [or](https://bitbucket.org/) [some](https://about.gitlab.com/) [competitor](https://www.codeplex.com/), [or](https://github.com/gogits/gogs) [maybe](https://about.gitlab.com/downloads/) [self-host](https://pypi.python.org/pypi/GitWeb))
+- If you've made a module meant to help other developers, then releasing a built version on [npmjs](https://www.npmjs.com/) is probably a good idea
+- If you've made something meant to be run by users in a browser, then (assuming you're a fairly pure freedom.js/clientside JavaScript app) all you really need is a static host, [of](https://5apps.com/) [which](https://www.netlify.com/) [there](https://www.bitballoon.com/) [are](https://divshot.com/) [very](https://getforge.com/) [many](https://pages.github.com/) (these are all somewhat developer-oriented, but you can also use just about any traditional webhost, server, VPS, or platform like AWS, or even file hosting services like Dropbox)
+
+Another thing you can do is integrate other typical developer tools from the JavaScript ecosystem (for building, testing, etc.). We use some of these in freedom.js, see the various badges and links in the README.md files of our repositories to get an idea.
