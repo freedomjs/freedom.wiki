@@ -1,0 +1,3 @@
+The freedom.js view API provides an interface for user interaction - a view exists as an iFrame, which is shown to the user in some way. Communication between the view and the freedom.js module is performed through the HTML5 `postMessage` mechanism, which this provider translates to freedom.js message events.
+
+You can see the [API itself](https://github.com/freedomjs/freedom/blob/74713e46a8ee65abbd41d679ccdf6c3ff9e0794c/interface/core.view.json), and to see it in action check out the [connections demo](https://github.com/freedomjs/freedom/tree/master/demo/connections) (to actually see the demo, run `grunt demo` from the base of the repository).
