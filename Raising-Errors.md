@@ -4,7 +4,10 @@ Specifically, if the error being returned by a method being exposed to a consume
 
 For example (as the return line of a function meant to pass a promise through a freedom.js interface):
 
-    return Promise.reject(Error('My error message'));  // BAD - don't do, will fail to be passed
-    return Promise.reject('My error message');  // GOOD - will be passed to consuming module
+    // BAD - don't do, will fail to be passed
+    return Promise.reject(Error('My error message'));
+
+    // GOOD - will be passed to consuming module
+    return Promise.reject('My error message');
 
 These messages themselves should be documented in your manifest under the key `ERRCDODE` (see [freedom-pgp-e2e](https://github.com/freedomjs/freedom-pgp-e2e/blob/master/src/pgpapi.json) for an example).
