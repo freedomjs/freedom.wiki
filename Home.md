@@ -27,6 +27,7 @@
 * [Debugging] (wiki/Debugging)
 * [Testing providers] (wiki/Provider-Testing)
 * [Logging] (wiki/Logging)
+* [Raising Errors] (wiki/Raising-Errors)
 
 # Contributing to freedom.js
 * [freedom.js structure] (wiki/freedom.js-structure)
